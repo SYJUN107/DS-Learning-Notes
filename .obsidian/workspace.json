@@ -4,41 +4,25 @@
     "type": "split",
     "children": [
       {
-        "id": "5294b947186ce518",
+        "id": "c537e4519053fa49",
         "type": "tabs",
         "children": [
           {
-            "id": "e2590732679a6ad1",
+            "id": "92be6d567301e4c6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-Machine Learning Core/01-Foundations/04-Feature Selection Dimensionality Reduction.md",
-                "mode": "source",
+                "file": "01-Machine Learning Core/02-Supervised Learning Algorithms/01-Regression Models.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "04-Feature Selection Dimensionality Reduction"
-            }
-          },
-          {
-            "id": "705eba2e724e24f6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01-Machine Learning Core/01-Foundations/04-Feature Selection Dimensionality Reduction.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "04-Feature Selection Dimensionality Reduction"
+              "title": "01-Regression Models"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -186,11 +170,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "705eba2e724e24f6",
+  "active": "92be6d567301e4c6",
   "lastOpenFiles": [
+    "01-Machine Learning Core/01-Foundations/04-Feature Selection Dimensionality Reduction.md",
+    "01-Machine Learning Core/02-Supervised Learning Algorithms/01-Regression Models.md",
     "01-Machine Learning Core/01-Foundations/02-Math Refresher Applied ML.md",
     "01-Machine Learning Core/01-Foundations/01-ML Fundamentals.md",
-    "01-Machine Learning Core/01-Foundations/04-Feature Selection Dimensionality Reduction.md",
     "01-Machine Learning Core/01-Foundations/03-Feature Engineering Advanced.md",
     "Untitled.base",
     "Untitled 1.base",
@@ -198,7 +183,6 @@
     "Untitled 4.base",
     "Untitled 3.base",
     "Untitled 2.base",
-    "01-Machine Learning Core/02-Supervised Learning Algorithms/01-Regression Models.md",
     "01-Machine Learning Core/02-Supervised Learning Algorithms/03- Ensemble Tree Models.md",
     "01-Machine Learning Core/04-Model Evaluation Selection/03-Hyperparameter Tuning.md",
     "01-Machine Learning Core/03-Unsupervised Learning Algorithms/01-Clustering.md",
